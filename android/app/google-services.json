@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "810777644667",
+    "project_id": "quill-67e9e",
+    "storage_bucket": "quill-67e9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810777644667:android:9d6061ed73a6d7055a1cde",
+        "android_client_info": {
+          "package_name": "com.example.quill"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxHk3FxVjOMfI9Hmway6C2eTqnUuKthN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
